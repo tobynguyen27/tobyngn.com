@@ -31,7 +31,7 @@ export default defineNuxtConfig({
           {
             binding: 'DB',
             database_name: 'personal-website',
-            database_id: 'ca4b213b-2dd8-43c1-a031-c01897790e6f',
+            database_id: '8b571b90-c792-452d-92b4-a0f783c92b40',
           },
         ],
       },
@@ -83,7 +83,7 @@ export default defineNuxtConfig({
   scripts: {
     registry: {
       cloudflareWebAnalytics: {
-        token: '9f9851e2882c483fa10750eaaf3fbb69',
+        token: 'a290ea7ec4d44f0a9f5d8e1461bbe9e0',
         trigger: 'onNuxtReady',
       },
     },
@@ -99,7 +99,7 @@ export default defineNuxtConfig({
   },
   // SEO
   site: {
-    url: 'https://tobyngn.com',
+    url: 'https://tobyngn.me',
     name: 'Toby Nguyen',
     description: 'Toby Nguyen\'s personal website',
     defaultLocale: 'en',
