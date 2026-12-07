@@ -26,12 +26,14 @@
     "@nuxtjs/seo": "^6.1.0",
     "@takumi-rs/core": "^2.22.1",
     "@takumi-rs/wasm": "^2.22.1",
+    "@zod/mini": "^4.6.7",
     "eslint": "^10.16.0",
     "geist": "^1.9.2",
     "nuxt": "^4.7.1",
     "pg": "^8.23.1",
     "vue": "^3.5.47",
-    "vue-router": "^5.6.1"
+    "vue-router": "^5.6.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
